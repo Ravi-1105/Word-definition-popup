@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Word Definition Popup",
+  "version": "1.0",
+  "description": "Shows definitions for selected words on any webpage.",
+  "permissions": ["contextMenus", "activeTab", "scripting"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "128": "icon.png"
+  }
+}
